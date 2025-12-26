@@ -1,0 +1,9 @@
+
+{
+  "name": "SwipeFlow Cards",
+  "version": "1.1.0",
+  "description": "High-performance card swiping app built with React and Framer Motion. Minimalist version without README.",
+  "author": "zilah7",
+  "repository": "https://github.com/zilah7/RN-EXPO-ANIMATION",
+  "requestFramePermissions": []
+}
