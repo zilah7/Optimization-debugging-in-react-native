@@ -1,9 +1,5 @@
-
 {
-  "name": "SwipeFlow Cards",
-  "version": "1.1.0",
-  "description": "High-performance card swiping app built with React and Framer Motion. Minimalist version without README.",
-  "author": "zilah7",
-  "repository": "https://github.com/zilah7/RN-EXPO-ANIMATION",
+  "name": "Optimization & Debugging Masterclass",
+  "description": "A high-performance React application showcasing advanced optimization techniques (Memoization, Functional Updates) and robust error handling/debugging tools, inspired by the Session 14 Project Assignment.",
   "requestFramePermissions": []
 }
